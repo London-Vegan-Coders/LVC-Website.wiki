@@ -1,4 +1,8 @@
-# Starting a Jenkins docker container
+# Starting the Jenkins docker container
+
+Jenkins is run 24/7 as a service on an EC2 instance so it should seldom be manually started.
+
+However, if you really need to do so:
 
 1) Get public DNS from https://eu-west-2.console.aws.amazon.com/ec2/v2/home?region=eu-west-2#Instances
 
