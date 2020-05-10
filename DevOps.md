@@ -34,5 +34,5 @@
     * Connects the container to a network (already created earlier) named `jenkins`.
     * Used for communication between containers.
 * `--publish x:y`
-    * Maps the container port to the host machine port.
+    * Publishes a container port to a host machine port.
     * The first number `x` represents the port on the host while the last `y` represents the container’s port.
